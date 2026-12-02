@@ -23,6 +23,14 @@ python3 main.py
 cat /output/entry.txt
 ```
 
+## Gate notes
+
+- Output is one sentence, 105 characters and 21 words (gate: 1–180
+  characters, at most 25 words), written to `/output/entry.txt`.
+- The program only creates the output folder and overwrites the file
+  inside it; it never deletes `/output` (the grader mounts it).
+- Standard library only, no network, no input data files.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

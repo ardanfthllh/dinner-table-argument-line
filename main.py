@@ -15,7 +15,7 @@ defends salted butter at a dinner table until someone calls it a scam.
 import os
 from pathlib import Path
 
-# The unpopular food opinion. 21 words, 108 characters, one sentence.
+# The unpopular food opinion. 21 words, 105 characters, one sentence.
 ENTRY = (
     "Salted butter is a scam: unsalted butter plus a pinch of salt "
     "is the same thing, and the recipe knows it."
